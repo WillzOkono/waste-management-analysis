@@ -1,0 +1,865 @@
+Record ID,Collection Date,City,Waste Type,Weight Collected (kg),Disposal Outcome,Collection Agency
+1,10/20/2025,lagos,Glass,3276.7,Recycled,LAWMA
+2,12/11/2025,UYO,Electronic,2254,Landfill,AKSEPWMA
+3,23/09/2025,Kano,Glass,3402.3,Illegal Dumping,REMASAB
+4,15/12/2025,Lagos,Organic,4976.3,Landfill,LAWMA
+5,6/14/2025,Port  Harcourt,Organic,2647.2,Recycled,RIWAMA
+6,17/01/2025,Abuja,Plastic,,Recycled,AEPB
+7,9/4/2025, Port Harcourt,Organic,1822.4,Landfill,RIWAMA
+8,1/5/2025,kano,Glass,3354.7,Landfill,REMASAB
+9,6/11/2025,uyo,Mixed/General,2442.8,Landfill,AKSEPWMA
+10,24/05/2025,Abuja ,Organic,4810.7,landfill,AEPB
+11,6/16/2025,lagos,Mixed/General,4764.2,Recycled,LAWMA
+12,8/8/2025,ABUJA,Mixed/General,3764.9,Landfill,AEPB
+13,1/7/2025,Lagos,Glass,437,Landfill,LAWMA
+14,6/2/2025,Lagos,Paper,,Illegal Dumping,LAWMA
+15,2/15/2025,port harcourt,Organic,2961.3,Illegal Dumping,RIWAMA
+16,7/7/2025, Lagos,Mixed/General,3785.7,illegal dumping,LAWMA
+17,29/05/2025,kano,Paper,534.5,Illegal Dumping,REMASAB
+18,12/2/2025,Kano,Organic,2671.7,Landfill,REMASAB
+19,24/11/2025,Port Harcourt,Plastic,1719,Recycled,RIWAMA
+20,1/5/2025,KANO,Organic,3637.9, Landfill,REMASAB
+21,14/01/2025,Abuja,Mixed/General,4739.6,Recycled,AEPB
+22,5/2/2025,port harcourt,Paper,1960,Illegal Dumping,RIWAMA
+23,13/04/2025, Uyo,Mixed/General,1445,Landfill,AKSEPWMA
+24,12/9/2025, Port Harcourt,Glass,2027.2,Landfill,RIWAMA
+25,1/17/2025,lagos,Organic,917.5,Landfill,LAWMA
+26,9/25/2025,abuja,Mixed/General,503.5,Landfill,AEPB
+27,7/15/2025,Lagos,Glass,2493.2,Illegal Dumping,LAWMA
+28,10/8/2025,Abuja ,Mixed/General,,Landfill,AEPB
+29,1/8/2025,UYO,Glass,2279.5,Landfill,AKSEPWMA
+30,9/14/2025,UYO,Metal,2186,Landfill,AKSEPWMA
+31,11/29/2025,Port  Harcourt,Organic,1786.5,Landfill,RIWAMA
+32,1/16/2025,UYO,Plastic,1617,Landfill,AKSEPWMA
+33,11/5/2025,Abuja,Paper,2371.5,Landfill,AEPB
+34,10/2/2025,ABUJA,Metal,768.2,Landfill,AEPB
+35,10/7/2025,ABUJA,Organic,55.6,Landfill,AEPB
+36,10/26/2025,uyo,Mixed/General,3302.8,Illegal Dumping,AKSEPWMA
+37,10/31/2025,lagos,Metal,661.7,Landfill,LAWMA
+38,5/23/2025,UYO,Organic,900.4,Landfill,AKSEPWMA
+39,2/5/2025,port harcourt,Glass,2030.3,Landfill,RIWAMA
+40,1/10/2025,Port  Harcourt,Paper,,Landfill,RIWAMA
+41,15/02/2025,uyo,Metal,1478.3,Landfill,AKSEPWMA
+42,9/22/2025,port harcourt,Plastic,605.6,Recycled,RIWAMA
+43,10/3/2025,lagos,Organic,2318.5,Landfill,LAWMA
+44,9/24/2025,Kano,Plastic,3299.2,Landfill,REMASAB
+45,30/07/2025,Lagos,Glass,3091.8,Landfill,LAWMA
+46,6/7/2025,ABUJA,Organic,1707,recycled,AEPB
+47,14/01/2025,port harcourt,Paper,3821.5,Landfill,RIWAMA
+48,4/11/2025,Abuja ,Organic,4100.5,Landfill,AEPB
+49,7/13/2025,ABUJA,Plastic,1885.9,Landfill,AEPB
+50,10/31/2025,lagos,Organic,461.9,Landfill,LAWMA
+51,9/18/2025,UYO,Mixed/General,1165.9,Landfill,AKSEPWMA
+52,10/30/2025, Port Harcourt,Paper,4459.3,Landfill,RIWAMA
+54,17/08/2025,uyo,Mixed/General,1069.7,Landfill,AKSEPWMA
+56,14/11/2025, Lagos,Mixed/General,1312.7,Recycled,LAWMA
+57,3/9/2025,abuja,Plastic,154.7,Landfill,AEPB
+58,6/29/2025, Uyo,Plastic,4391.3,Landfill,AKSEPWMA
+59,2/19/2025,port harcourt,Glass,818.4,Recycled,RIWAMA
+61,13/11/2025,Port  Harcourt,Metal,3429.1,Landfill,RIWAMA
+62,27/08/2025, Lagos,Organic,3683.8,Landfill,LAWMA
+63,2/6/2025,port harcourt,Paper,4515.3,Landfill,RIWAMA
+64,4/11/2025,kano,Paper,4914.9,Landfill,REMASAB
+65,6/23/2025,lagos,Mixed/General,4586.5,Landfill,LAWMA
+66,28/02/2025,abuja,Metal,568.9,Landfill,AEPB
+67,7/22/2025,uyo,Plastic,3337.4,Landfill,AKSEPWMA
+68,8/8/2025, Port Harcourt,Paper,815.2,Illegal Dumping,RIWAMA
+69,23/01/2025,abuja,Mixed/General,3939.1,Landfill,AEPB
+70,4/3/2025, Port Harcourt,Plastic,2518.7,Landfill,RIWAMA
+71,4/26/2025,ABUJA,Organic,3811.2,Recycled,AEPB
+72,4/24/2025,Port Harcourt,Organic,1412.7,Illegal Dumping,RIWAMA
+73,10/15/2025,lagos,Metal,429.2,Landfill,LAWMA
+74,6/4/2025, Lagos,Paper,99999,landfill,LAWMA
+75,1/29/2025,Abuja,Mixed/General,4473.7, Recycled,AEPB
+76,1/9/2025, Lagos,Organic,4141.5,Landfill,LAWMA
+77,10/14/2025,abuja,Mixed/General,4273.1,Landfill,AEPB
+78,10/1/2025,uyo,Electronic,4555.6,Landfill,AKSEPWMA
+79,22/10/2025,LAGOS,Glass,3662.8,Recycled,LAWMA
+80,27/12/2025,lagos,Organic,1600.2,Landfill,LAWMA
+81,18/03/2025,port harcourt,Glass,4970.6,Recycled,RIWAMA
+82,1/16/2025,Lagos,Plastic,4034.4,Illegal Dumping,LAWMA
+83,26/09/2025,PORT HARCOURT,Metal,2901.1,Recycled,RIWAMA
+84,25/02/2025,Abuja ,Paper,4052.4,Landfill,AEPB
+85,14/10/2025,Kano,Mixed/General,1420.9,Landfill,REMASAB
+86,4/23/2025,kano,Plastic,3275.1,Landfill,REMASAB
+87,2/22/2025, Lagos,Plastic,884.6,Landfill,LAWMA
+88,1/6/2025,UYO,Metal,3549.4,Landfill,AKSEPWMA
+89,25/03/2025,PORT HARCOURT,Paper,2714.3,Recycled,RIWAMA
+90,25/12/2025,Abuja,Plastic,1737.4,Recycled,AEPB
+91,22/12/2025,Kano,Metal,2469.4,Landfill,REMASAB
+92,12/4/2025,lagos,Paper,3126.9,Recycled,LAWMA
+93,4/10/2025,ABUJA,Plastic,784.4,Recycled,AEPB
+94,9/2/2025,Abuja ,Organic,1694.2,Landfill,AEPB
+95,1/3/2025,LAGOS,Plastic,3945.1,Illegal Dumping,LAWMA
+96,11/14/2025,KANO,Paper,4896.7,Illegal Dumping,REMASAB
+97,20/03/2025,KANO,Organic,2580.5,Landfill,REMASAB
+98,6/27/2025,port harcourt,Paper,4487.8,Landfill,RIWAMA
+99,9/14/2025,ABUJA,Paper,662.2,Landfill,AEPB
+100,24/06/2025,lagos,Paper,3511.8,Landfill,LAWMA
+101,2/27/2025,KANO,Metal,4955.9,Landfill,REMASAB
+102,30/01/2025,uyo,Paper,4168.8,Recycled,AKSEPWMA
+103,13/01/2025,port harcourt,Organic,554.5,Illegal Dumping,RIWAMA
+104,9/23/2025,kano,Plastic,3404.5,Illegal Dumping,REMASAB
+105,7/12/2025,LAGOS,Paper,1409.2,Landfill,LAWMA
+106,8/27/2025,Kano,Metal,1100.4,Recycled,REMASAB
+107,7/11/2025, Lagos,Paper,1497.6,Landfill,LAWMA
+108,12/2/2025,kano,Organic,194.5,landfill,REMASAB
+109,12/3/2025,Lagos,Organic,4765.9,Landfill,LAWMA
+111,12/3/2025,port harcourt,Organic,248.6,illegal dumping,RIWAMA
+112,3/4/2025,ABUJA,Metal,848.7,Landfill,AEPB
+113,3/8/2025, Lagos,Plastic,4805.4,Recycled,LAWMA
+114,7/11/2025,Abuja ,Plastic,590.4,Landfill,AEPB
+115,11/27/2025,port harcourt,Glass,1329.9,Recycled,RIWAMA
+116,2/11/2025,lagos,Paper,4439.2,Recycled,LAWMA
+117,10/17/2025, Uyo,Glass,2325.5,Landfill,AKSEPWMA
+118,1/16/2025, Lagos,Mixed/General,4636.4,Recycled,LAWMA
+119,6/25/2025,Port  Harcourt,Organic,,Illegal Dumping,RIWAMA
+120,6/7/2025,Uyo,Organic,4288.9,Recycled,AKSEPWMA
+121,3/9/2025,abuja,Mixed/General,2851.8,Illegal Dumping,AEPB
+122,1/8/2025,UYO,Plastic,3155,Landfill,AKSEPWMA
+123,12/27/2025,Kano,Plastic,2083.7,Landfill,REMASAB
+124,8/4/2025, Lagos,Organic,698.2,Recycled,LAWMA
+125,15/10/2025,lagos,Glass,619.5,Illegal Dumping,LAWMA
+126,5/28/2025,ABUJA,Organic,2012.8,Recycled,AEPB
+127,8/3/2025,Port Harcourt,Organic,3866.4,Landfill,RIWAMA
+128,3/12/2025,LAGOS,Organic,747.9,Recycled,LAWMA
+129,28/03/2025,Abuja ,Organic,2979.6,Recycled,AEPB
+130,30/06/2025,kano,Plastic,2131,Landfill,REMASAB
+131,3/10/2025,Abuja ,Organic,1893.8,Recycled,AEPB
+132,5/3/2025,kano,Organic,168.5,Landfill,REMASAB
+133,3/1/2025,Uyo,Plastic,3937.2,Landfill,AKSEPWMA
+134,5/28/2025,Abuja,Plastic,1171.1,Landfill,AEPB
+135,6/25/2025,Kano,Organic,99999,Recycled,REMASAB
+136,10/11/2025,LAGOS,Organic,3116.6,Landfill,LAWMA
+137,11/29/2025,kano,Organic,4591,Recycled,REMASAB
+138,9/4/2025,PORT HARCOURT,Paper,2648.6,Illegal Dumping,RIWAMA
+139,15/05/2025, Uyo,Paper,4410.3,Landfill,AKSEPWMA
+140,1/28/2025,KANO,Paper,3634.1,Landfill,REMASAB
+141,5/21/2025,lagos,Organic,2147.1,Recycled,LAWMA
+142,10/1/2025,ABUJA,Plastic,4096.7,Recycled,AEPB
+143,3/13/2025,Kano,Mixed/General,99999,Landfill,REMASAB
+144,7/5/2025,Lagos,Organic,2684.3,Recycled,LAWMA
+145,7/3/2025,lagos,Mixed/General,1929.5,Landfill,LAWMA
+146,4/3/2025,Abuja,Metal,1289.2,Illegal Dumping,AEPB
+147,11/20/2025,port harcourt,Paper,56,Landfill,RIWAMA
+148,30/04/2025,uyo,Plastic,510.9,Landfill,AKSEPWMA
+149,30/09/2025,port harcourt,Plastic,699.2,Landfill,RIWAMA
+150,18/10/2025,kano,Metal,1509.9,Illegal Dumping,REMASAB
+151,8/28/2025,Lagos,Glass,3887.9,Landfill,LAWMA
+152,5/5/2025,kano,Organic,1093.4,Landfill,REMASAB
+153,1/23/2025, Lagos,Paper,925.7,Illegal Dumping,LAWMA
+154,4/3/2025,Kano,Paper,1964,Landfill,REMASAB
+155,9/30/2025,LAGOS,Plastic,3539,Recycled,LAWMA
+156,8/22/2025,lagos,Glass,4010.9,Illegal Dumping,LAWMA
+157,3/15/2025,Abuja,Glass,3169.2,Landfill,AEPB
+158,8/1/2025,abuja,Glass,4407.7,Landfill,AEPB
+159,6/20/2025,Port Harcourt,Glass,1990.3,Illegal Dumping,RIWAMA
+160,11/18/2025,Port Harcourt,Mixed/General,1704.9,Landfill,RIWAMA
+161,5/28/2025,Abuja,Organic,3237.9,Landfill,AEPB
+162,4/22/2025, Uyo,Glass,4258,Illegal Dumping,AKSEPWMA
+163,9/10/2025, Port Harcourt,Plastic,2570.4,Landfill,RIWAMA
+164,7/10/2025,ABUJA,Metal,4404,Landfill,AEPB
+165,9/18/2025,Abuja ,Glass,1429.5,Recycled,AEPB
+166,11/19/2025,abuja,Electronic,467.3,Illegal Dumping,AEPB
+167,8/2/2025,abuja,Paper,3640.6,Recycled,AEPB
+168,5/26/2025, Lagos,Paper,,Landfill,LAWMA
+169,14/02/2025,Abuja ,Glass,4063.8,Landfill,AEPB
+170,10/19/2025,port harcourt,Organic,237.8,Landfill,RIWAMA
+171,26/01/2025, Lagos,Paper,1780.8,Recycled,LAWMA
+172,5/13/2025,Port Harcourt,Mixed/General,1633.4,illegal dumping,RIWAMA
+173,3/20/2025,port harcourt,Plastic,4181.6,Illegal Dumping,RIWAMA
+174,5/11/2025, Lagos,Metal,3944.4,Landfill,LAWMA
+175,11/21/2025,LAGOS,Paper,2245.5,Landfill,LAWMA
+176,5/10/2025,PORT HARCOURT,Paper,1223.5,Landfill,RIWAMA
+177,3/22/2025,KANO,Electronic,4480.8,Landfill,REMASAB
+178,7/31/2025,ABUJA,Paper,542.2,Landfill,AEPB
+179,11/15/2025,kano,Plastic,2719.9, Illegal Dumping,REMASAB
+180,22/04/2025,kano,Organic,2032.7,Landfill,REMASAB
+181,6/13/2025,Port Harcourt,Plastic,1452,Illegal Dumping,RIWAMA
+182,2/3/2025,kano,Metal,2652.1,Landfill,REMASAB
+183,7/1/2025,ABUJA,Organic,3886.1,Landfill,AEPB
+184,17/12/2025,UYO,Organic,3144,Illegal Dumping,AKSEPWMA
+185,9/12/2025,LAGOS,Plastic,2589.3,Recycled,LAWMA
+186,11/6/2025,Uyo,Paper,4585.4,Illegal Dumping,AKSEPWMA
+187,10/5/2025,LAGOS,Plastic,821.7,Landfill,LAWMA
+188,11/23/2025,ABUJA,Metal,3691.2,Landfill,AEPB
+189,12/1/2025, Uyo,Organic,3409.1,Landfill,AKSEPWMA
+190,4/27/2025,Lagos,Metal,253.8,Recycled,LAWMA
+191,8/30/2025,LAGOS,Plastic,1383.4,Landfill,LAWMA
+192,20/02/2025,uyo,Glass,4869.3,Landfill,AKSEPWMA
+193,5/31/2025,LAGOS,Plastic,1189.3,Landfill,LAWMA
+194,5/27/2025,Abuja,Mixed/General,1211.2,Landfill,AEPB
+195,12/8/2025, Uyo,Glass,3481.1,Illegal Dumping,AKSEPWMA
+196,12/30/2025,uyo,Mixed/General,3889.3,Landfill,AKSEPWMA
+197,3/25/2025, Uyo,Metal,769.9,Landfill,AKSEPWMA
+198,5/15/2025,Abuja ,Organic,95.7,Landfill,AEPB
+199,11/7/2025,Abuja,Organic,4779.9,Landfill,AEPB
+200,8/26/2025,ABUJA,Mixed/General,1570.7,Landfill,AEPB
+201,24/03/2025,UYO,Metal,1357.7,Illegal Dumping,AKSEPWMA
+202,2/7/2025,uyo,Plastic,4030.3,Landfill,AKSEPWMA
+203,10/29/2025,ABUJA,Electronic,2625.3,Landfill,AEPB
+204,21/03/2025,LAGOS,Plastic,1806.1,Landfill,LAWMA
+205,17/12/2025,ABUJA,Organic,2914.4,Recycled,AEPB
+206,27/11/2025,Port  Harcourt,Paper,4812.9,Illegal Dumping,RIWAMA
+207,11/20/2025,ABUJA,Organic,4027.5,Landfill,AEPB
+208,15/07/2025,Kano,Glass,4956.3,Illegal Dumping,REMASAB
+209,7/4/2025,uyo,Electronic,2937.8,Landfill,AKSEPWMA
+210,4/9/2025,lagos,Mixed/General,851.2,Recycled,LAWMA
+211,5/9/2025,port harcourt,Glass,2710.8,Landfill,RIWAMA
+212,1/7/2025,kano,Metal,3811.7,Landfill,REMASAB
+213,11/11/2025,Port Harcourt,Glass,4072.4,Illegal Dumping,RIWAMA
+214,10/23/2025,kano,Plastic,4507,Illegal Dumping,REMASAB
+215,7/29/2025,Kano,Mixed/General,4098.5,Recycled,REMASAB
+216,2/27/2025,Port  Harcourt,Metal,968.8,Illegal Dumping,RIWAMA
+217,1/21/2025,Uyo,Paper,2429, Landfill,AKSEPWMA
+218,25/05/2025,Port Harcourt,Paper,3138.7,Illegal Dumping,RIWAMA
+219,8/30/2025,LAGOS,Paper,4987.5,landfill,LAWMA
+220,15/11/2025,Port Harcourt,Glass,4112.9,Illegal Dumping,RIWAMA
+221,3/9/2025,Uyo,Organic,3457.8,Landfill,AKSEPWMA
+222,8/9/2025,uyo,Metal,1372.5,Landfill,AKSEPWMA
+223,3/20/2025,Lagos,Organic,2444.3,Landfill,LAWMA
+224,7/6/2025,lagos,Electronic,1093.1,Recycled,LAWMA
+225,3/11/2025,PORT HARCOURT,Paper,2008.4,Landfill,RIWAMA
+226,11/26/2025,Kano,Metal,1441.1,Landfill,REMASAB
+227,2/11/2025,LAGOS,Mixed/General,3726.9,Landfill,LAWMA
+228,10/13/2025,port harcourt,Mixed/General,2703.3,Landfill,RIWAMA
+229,5/20/2025,Lagos,Plastic,225,Illegal Dumping,LAWMA
+230,1/4/2025, Uyo,Organic,1251.1,Landfill,AKSEPWMA
+231,30/09/2025,LAGOS,Electronic,4771.4,Recycled,LAWMA
+232,9/26/2025,Abuja ,Organic,4542,Landfill,AEPB
+233,7/16/2025, Lagos,Plastic,3141.5,Landfill,LAWMA
+234,13/04/2025,Abuja,Metal,4498,Landfill,AEPB
+235,7/27/2025,Kano,Paper,2980.5,Illegal Dumping,REMASAB
+236,26/06/2025,KANO,Plastic,4394.9,Recycled,REMASAB
+237,12/4/2025,ABUJA,Paper,99999,illegal dumping,AEPB
+238,9/27/2025,LAGOS,Organic,1242.1,Landfill,LAWMA
+239,1/20/2025,Abuja,Organic,1364.7,Recycled,AEPB
+240,2/27/2025,ABUJA,Paper,4632.1,Landfill,AEPB
+241,19/08/2025,Abuja,Organic,570.4,Landfill,AEPB
+242,9/21/2025,KANO,Organic,,Landfill,REMASAB
+243,5/24/2025,Port  Harcourt,Electronic,165,recycled,RIWAMA
+244,12/29/2025,abuja,Organic,2795.8,Landfill,AEPB
+245,21/06/2025,lagos,Plastic,3978.3,Landfill,LAWMA
+246,27/03/2025,Kano,Organic,4693.7,Landfill,REMASAB
+247,19/09/2025,Lagos,Plastic,2262.8,recycled,LAWMA
+248,7/12/2025,UYO,Organic,570.4,Landfill,AKSEPWMA
+249,10/14/2025,Port Harcourt,Plastic,2705.5,Illegal Dumping,RIWAMA
+250,4/8/2025,Uyo,Electronic,925.3,Landfill,AKSEPWMA
+251,11/8/2025, Uyo,Mixed/General,3284.1,Illegal Dumping,AKSEPWMA
+252,12/15/2025,Kano,Organic,3635.1,Landfill,REMASAB
+253,11/2/2025,Abuja ,Organic,1470.1,Illegal Dumping,AEPB
+254,10/16/2025,port harcourt,Organic,4965.4,Landfill,RIWAMA
+255,6/27/2025, Lagos,Organic,1084.5,Landfill,LAWMA
+256,12/5/2025,Kano,Glass,3621.2,Illegal Dumping,REMASAB
+257,9/24/2025,kano,Paper,4020,Recycled,REMASAB
+258,1/21/2025,Port  Harcourt,Plastic,2964.8,Landfill,RIWAMA
+259,6/6/2025, Uyo,Electronic,983.3,Recycled,AKSEPWMA
+260,9/9/2025,PORT HARCOURT,Organic,2836.1,recycled,RIWAMA
+261,9/30/2025,lagos,Plastic,4196.2,Recycled,LAWMA
+262,9/20/2025, Lagos,Mixed/General,3009.8,Recycled,LAWMA
+263,7/21/2025,UYO,Mixed/General,740.4,Landfill,AKSEPWMA
+264,16/12/2025,kano,Organic,2051.7,Recycled,REMASAB
+265,2/26/2025,LAGOS,Organic,4882.6,Recycled,LAWMA
+266,23/08/2025,kano,Metal,4130.6,landfill,REMASAB
+267,11/30/2025, Uyo,Mixed/General,3785.8,Illegal Dumping,AKSEPWMA
+268,11/24/2025, Port Harcourt,Organic,,Illegal Dumping,RIWAMA
+269,7/7/2025, Uyo,Organic,92,Landfill,AKSEPWMA
+270,8/31/2025,lagos,Organic,3080.9,Recycled,LAWMA
+271,12/13/2025,ABUJA,Mixed/General,1813.6,Landfill,AEPB
+272,11/14/2025,kano,Mixed/General,2042.1,Illegal Dumping,REMASAB
+273,6/4/2025,PORT HARCOURT,Organic,4405.6,Landfill,RIWAMA
+274,10/17/2025,KANO,Paper,,Recycled,REMASAB
+275,3/9/2025,Lagos,Plastic,1752.1,Recycled,LAWMA
+276,9/7/2025,LAGOS,Mixed/General,2524.8,Recycled,LAWMA
+277,4/18/2025, Lagos,Organic,2573.6,Landfill,LAWMA
+278,9/8/2025,Kano,Mixed/General,788.9,Landfill,REMASAB
+279,12/4/2025,Abuja ,Organic,3246.3,Landfill,AEPB
+280,10/23/2025,Abuja,Glass,456.5,Recycled,AEPB
+281,14/11/2025, Lagos,Plastic,2955.7,Landfill,LAWMA
+282,17/06/2025,Abuja ,Organic,1186.2,Landfill,AEPB
+283,8/9/2025,Abuja ,Plastic,2321.9,Landfill,AEPB
+284,31/05/2025,port harcourt,Organic,2223.7,Recycled,RIWAMA
+285,9/27/2025,abuja,Plastic,703.8,Recycled,AEPB
+286,11/15/2025,UYO,Organic,2736,Landfill,AKSEPWMA
+287,12/6/2025,PORT HARCOURT,Glass,1640.9,Landfill,RIWAMA
+288,11/27/2025,PORT HARCOURT,Organic,1135.6,Landfill,RIWAMA
+289,7/15/2025,Kano,Plastic,3336.4,Illegal Dumping,REMASAB
+290,8/30/2025,kano,Organic,1617,Illegal Dumping,REMASAB
+291,1/1/2025,PORT HARCOURT,Mixed/General,,Illegal Dumping,RIWAMA
+292,26/01/2025,Kano,Organic,2508.4,Landfill,REMASAB
+293,7/19/2025,kano,Plastic,1935.5,Recycled,REMASAB
+294,22/06/2025,Lagos,Electronic,2123.9,Landfill,LAWMA
+295,4/14/2025,KANO,Glass,864.7,Recycled,REMASAB
+296,1/5/2025,KANO,Mixed/General,1412.4,Landfill,REMASAB
+297,4/10/2025,lagos,Metal,3251.1,Recycled,LAWMA
+298,9/3/2025, Port Harcourt,Plastic,2442.5,landfill,RIWAMA
+299,10/28/2025,uyo,Plastic,1626.2,Landfill,AKSEPWMA
+300,12/24/2025, Uyo,Paper,3642.4, Landfill,AKSEPWMA
+301,16/02/2025,lagos,Paper,3275.8,Recycled,LAWMA
+302,4/23/2025,UYO,Organic,2407.6,Illegal Dumping,AKSEPWMA
+303,16/01/2025, Lagos,Plastic,2503.6,Landfill,LAWMA
+304,6/5/2025,Abuja,Organic,355.7,Recycled,AEPB
+305,10/13/2025,KANO,Mixed/General,2790.8,Landfill,REMASAB
+306,2/11/2025,ABUJA,Organic,379.9,Landfill,AEPB
+307,2/14/2025,Abuja ,Organic,4342.6,Landfill,AEPB
+308,10/18/2025,KANO,Organic,102.4,Illegal Dumping,REMASAB
+309,5/9/2025, Lagos,Mixed/General,1237.5,Landfill,LAWMA
+310,10/1/2025,abuja,Paper,1558,Recycled,AEPB
+311,10/13/2025,kano,Glass,2384.3,Recycled,REMASAB
+312,28/09/2025,Lagos,Metal,,Landfill,LAWMA
+313,5/4/2025,LAGOS,Plastic,4139,Landfill,LAWMA
+314,1/4/2025,port harcourt,Paper,4551.5,Illegal Dumping,RIWAMA
+315,9/13/2025,lagos,Organic,4129.3,landfill,LAWMA
+316,1/31/2025,Abuja,Metal,4779.7,Landfill,AEPB
+317,10/23/2025,lagos,Plastic,4176.8,Landfill,LAWMA
+318,3/28/2025,uyo,Organic,382.3,Landfill,AKSEPWMA
+319,10/2/2025,ABUJA,Electronic,3962.1,Recycled,AEPB
+320,7/9/2025,Lagos,Organic,1907.8,Recycled,LAWMA
+321,1/9/2025,LAGOS,Glass,2902.4,Landfill,LAWMA
+322,27/05/2025,Port  Harcourt,Plastic,2909,Landfill,RIWAMA
+323,11/17/2025,Uyo,Organic,4963.9,Illegal Dumping,AKSEPWMA
+324,8/7/2025,Abuja,Organic,3171.1,Recycled,AEPB
+325,2/9/2025,LAGOS,Organic,3136.3,Landfill,LAWMA
+326,1/11/2025, Lagos,Organic,2361.7,landfill,LAWMA
+327,6/6/2025,PORT HARCOURT,Paper,3552.4,Landfill,RIWAMA
+328,11/2/2025,lagos,Mixed/General,4769.6,Landfill,LAWMA
+329,18/03/2025,Uyo,Mixed/General,1469.8,Landfill,AKSEPWMA
+330,9/24/2025,LAGOS,Paper,1620.2,Landfill,LAWMA
+331,8/22/2025,Port  Harcourt,Organic,3807.1,Landfill,RIWAMA
+332,9/15/2025,LAGOS,Metal,2444.6,Landfill,LAWMA
+333,5/25/2025,lagos,Organic,3999.9,Landfill,LAWMA
+334,6/11/2025,Abuja,Glass,2981.9,Landfill,AEPB
+335,10/16/2025,Abuja ,Mixed/General,2396.8,Landfill,AEPB
+336,5/29/2025,port harcourt,Metal,1289.4,Illegal Dumping,RIWAMA
+337,2/14/2025,KANO,Organic,87.1,Landfill,REMASAB
+338,10/4/2025,Port  Harcourt,Mixed/General,552,Landfill,RIWAMA
+339,11/24/2025, Lagos,Mixed/General,4564.9,Recycled,LAWMA
+340,7/7/2025,Abuja,Metal,2836.1,Landfill,AEPB
+341,4/6/2025,LAGOS,Glass,4246,Landfill,LAWMA
+342,6/8/2025, Lagos,Plastic,231.3,Landfill,LAWMA
+343,7/6/2025,abuja,Plastic,1643.9,Illegal Dumping,AEPB
+343,7/6/2025,abuja,Plastic,1643.9,Illegal Dumping,AEPB
+345,1/27/2025,Abuja ,Plastic,1526.4,Landfill,AEPB
+346,11/8/2025, Port Harcourt,Organic,147.8,Landfill,RIWAMA
+347,11/18/2025,Uyo,Plastic,4642.1,Landfill,AKSEPWMA
+348,5/22/2025,KANO,Organic,248.6,Illegal Dumping,REMASAB
+349,4/1/2025,Abuja,Organic,1196.6,Landfill,AEPB
+350,17/12/2025, Lagos,Plastic,4499,Recycled,LAWMA
+351,2/25/2025,abuja,Organic,1283,Landfill,AEPB
+352,2/4/2025, Lagos,Paper,3675,Recycled,LAWMA
+353,11/4/2025,kano,Plastic,4778.7,Landfill,REMASAB
+354,8/6/2025, Lagos,Glass,1216.8,Recycled,LAWMA
+355,15/04/2025,Lagos,Paper,243.5,Landfill,LAWMA
+355,15/04/2025,Lagos,Paper,243.5,Landfill,LAWMA
+357,6/23/2025,uyo,Plastic,4015,Landfill,AKSEPWMA
+358,3/8/2025,KANO,Organic,1950.1,Recycled,REMASAB
+359,1/1/2025,Port  Harcourt,Organic,1336.6,Recycled,RIWAMA
+360,1/21/2025, Port Harcourt,Plastic,1659.9,Recycled,RIWAMA
+361,27/05/2025,KANO,Organic,751.3,Landfill,REMASAB
+362,10/2/2025,Port  Harcourt,Mixed/General,3625.3,Recycled,RIWAMA
+363,11/8/2025,Kano,Paper,3372.7,Illegal Dumping,REMASAB
+364,10/25/2025, Lagos,Organic,3612, Landfill,LAWMA
+365,20/10/2025,kano,Mixed/General,2788.5,Landfill,REMASAB
+366,5/16/2025,Port  Harcourt,Paper,1706.4,Illegal Dumping,RIWAMA
+367,23/01/2025,UYO,Glass,731.3,Landfill,AKSEPWMA
+368,24/05/2025,LAGOS,Mixed/General,2574.3,Recycled,LAWMA
+369,5/8/2025,ABUJA,Paper,2055.9,Recycled,AEPB
+370,14/07/2025,port harcourt,Metal,2676.6,Recycled,RIWAMA
+371,6/20/2025,LAGOS,Paper,4857, Landfill,LAWMA
+372,10/4/2025,UYO,Organic,782,Landfill,AKSEPWMA
+373,9/6/2025,Uyo,Plastic,4114.7,Landfill,AKSEPWMA
+374,6/6/2025,kano,Plastic,3704.3,Landfill,REMASAB
+375,7/4/2025,PORT HARCOURT,Organic,2088.6,Illegal Dumping,RIWAMA
+376,2/15/2025,UYO,Glass,,Landfill,AKSEPWMA
+377,28/03/2025,LAGOS,Metal,474,Recycled,LAWMA
+378,22/08/2025,Port  Harcourt,Plastic,4677,Landfill,RIWAMA
+379,1/4/2025,KANO,Plastic,1830.3,Landfill,REMASAB
+380,12/30/2025,lagos,Glass,4467.4,Landfill,LAWMA
+381,18/09/2025,Abuja ,Organic,2094.2,Illegal Dumping,AEPB
+382,5/23/2025,Kano,Glass,2512.2,Illegal Dumping,REMASAB
+383,5/14/2025,port harcourt,Electronic,2667.9,Illegal Dumping,RIWAMA
+384,3/16/2025, Port Harcourt,Mixed/General,809.7,Landfill,RIWAMA
+385,23/07/2025,KANO,Organic,4302.5,Landfill,REMASAB
+386,8/21/2025,UYO,Glass,2133.2,Illegal Dumping,AKSEPWMA
+387,4/18/2025,Uyo,Organic,2761.5,Landfill,AKSEPWMA
+388,17/12/2025,kano,Organic,1635.6,Landfill,REMASAB
+389,2/1/2025,Uyo,Organic,437,Landfill,AKSEPWMA
+390,8/31/2025, Uyo,Mixed/General,4613.7,Landfill,AKSEPWMA
+391,28/02/2025,abuja,Organic,1010,landfill,AEPB
+392,9/30/2025,UYO,Organic,2568.3,Landfill,AKSEPWMA
+393,5/8/2025,Kano,Mixed/General,337.8,Illegal Dumping,REMASAB
+394,8/3/2025,abuja,Mixed/General,2579.2,Landfill,AEPB
+395,10/19/2025,Lagos,Organic,4814.1,Recycled,LAWMA
+396,11/22/2025, Port Harcourt,Paper,280.7,Landfill,RIWAMA
+397,1/1/2025,Abuja ,Metal,4988.9, Landfill,AEPB
+398,3/1/2025,lagos,Mixed/General,3353.2,Recycled,LAWMA
+399,9/4/2025,KANO,Plastic,162.6,Landfill,REMASAB
+400,7/17/2025,Abuja ,Paper,4731.8,Landfill,AEPB
+401,9/10/2025,PORT HARCOURT,Electronic,610.9,Landfill,RIWAMA
+402,7/3/2025,Uyo,Paper,1678.9,Landfill,AKSEPWMA
+403,8/24/2025,uyo,Plastic,565.8,Illegal Dumping,AKSEPWMA
+404,6/5/2025,kano,Organic,2502.9,Landfill,REMASAB
+405,1/16/2025, Port Harcourt,Metal,4179.7,Landfill,RIWAMA
+406,8/11/2025,Lagos,Organic,4002.1,Landfill,LAWMA
+407,5/22/2025,Port  Harcourt,Organic,3577,Recycled,RIWAMA
+408,4/8/2025,uyo,Glass,4863.8,Landfill,AKSEPWMA
+409,9/20/2025,KANO,Metal,125.9,Illegal Dumping,REMASAB
+410,7/26/2025,Uyo,Mixed/General,1796.9,Landfill,AKSEPWMA
+411,1/8/2025,lagos,Glass,1429.1,Landfill,LAWMA
+412,7/2/2025,abuja,Organic,99999,Landfill,AEPB
+413,7/6/2025,Lagos,Paper,173.2,Recycled,LAWMA
+414,12/28/2025,abuja,Organic,1967.2,Landfill,AEPB
+415,1/7/2025,kano,Paper,2158.4,Illegal Dumping,REMASAB
+416,12/27/2025,lagos,Plastic,1099.6,Landfill,LAWMA
+417,8/19/2025,ABUJA,Organic,1326.1,Recycled,AEPB
+418,11/8/2025, Lagos,Metal,2746.6,Recycled,LAWMA
+419,5/23/2025,Uyo,Organic,3576.8,Landfill,AKSEPWMA
+420,1/3/2025,Abuja,Organic,2736.5,Illegal Dumping,AEPB
+421,9/5/2025,Lagos,Paper,4115.1,Landfill,LAWMA
+422,4/14/2025,kano,Paper,4677.4,Landfill,REMASAB
+423,4/29/2025,Port  Harcourt,Paper,,Landfill,RIWAMA
+424,10/13/2025,lagos,Paper,1242,Recycled,LAWMA
+425,10/22/2025,KANO,Electronic,4596.8,Recycled,REMASAB
+426,12/22/2025,Uyo,Organic,3932.6,Landfill,AKSEPWMA
+427,11/8/2025,Kano,Metal,1989.6,Landfill,REMASAB
+428,11/7/2025,PORT HARCOURT,Glass,3932.4,Landfill,RIWAMA
+429,30/11/2025,KANO,Paper,3585.5,Illegal Dumping,REMASAB
+,,,,,,
+430,7/14/2025,LAGOS,Paper,4273.2,Landfill,LAWMA
+431,25/09/2025,port harcourt,Mixed/General,3392.7,Illegal Dumping,RIWAMA
+432,7/14/2025,Abuja ,Paper,3175.8,Landfill,AEPB
+433,3/15/2025,uyo,Glass,2102.9,Landfill,AKSEPWMA
+434,6/3/2025,Lagos,Plastic,4075.2,Illegal Dumping,LAWMA
+434,6/3/2025,Lagos,Plastic,4075.2,Illegal Dumping,LAWMA
+436,10/31/2025,lagos,Metal,832.8,Recycled,LAWMA
+437,12/18/2025,uyo,Plastic,,Landfill,AKSEPWMA
+438,9/20/2025,Uyo,Organic,1564,Illegal Dumping,AKSEPWMA
+439,11/16/2025,PORT HARCOURT,Organic,3389.3,Recycled,RIWAMA
+440,10/20/2025,abuja,Mixed/General,345.8,Recycled,AEPB
+441,5/17/2025,LAGOS,Plastic,65.6,Recycled,LAWMA
+442,22/12/2025,Port Harcourt,Plastic,2116.5,Recycled,RIWAMA
+443,4/17/2025,UYO,Paper,3450.7,Landfill,AKSEPWMA
+444,5/9/2025,Kano,Paper,4482.9,Illegal Dumping,REMASAB
+445,9/23/2025,kano,Mixed/General,989,Landfill,REMASAB
+446,3/19/2025,Abuja ,Organic,1874.1,Landfill,AEPB
+447,29/06/2025,abuja,Organic,3375.2,Illegal Dumping,AEPB
+448,7/10/2025, Uyo,Organic,4858.1,Landfill,AKSEPWMA
+449,30/10/2025,LAGOS,Plastic,236.8,Illegal Dumping,LAWMA
+450,24/05/2025,Port Harcourt,Paper,4132.9,Landfill,RIWAMA
+451,12/17/2025, Port Harcourt,Plastic,3852.2,illegal dumping,RIWAMA
+452,9/2/2025,KANO,Plastic,2284.2,Illegal Dumping,REMASAB
+453,10/14/2025,Port Harcourt,Plastic,2162.7, Illegal Dumping,RIWAMA
+454,10/25/2025,abuja,Plastic,4754.3,Landfill,AEPB
+455,4/4/2025,Uyo,Glass,3077.7,Landfill,AKSEPWMA
+455,4/4/2025,Uyo,Glass,3077.7,Landfill,AKSEPWMA
+457,6/3/2025,KANO,Plastic,3983.7, Illegal Dumping,REMASAB
+458,8/16/2025,lagos,Plastic,2674.7,Landfill,LAWMA
+459,8/30/2025,Kano,Organic,1608.1,Illegal Dumping,REMASAB
+460,6/16/2025,kano,Mixed/General,3381,Illegal Dumping,REMASAB
+461,3/28/2025,Lagos,Paper,2599.7,Recycled,LAWMA
+462,7/7/2025,port harcourt,Glass,627.1,Illegal Dumping,RIWAMA
+463,5/25/2025,Kano,Plastic,2916.6,landfill,REMASAB
+464,7/19/2025,Kano,Glass,,Landfill,REMASAB
+465,11/14/2025,UYO,Glass,114.6,Landfill,AKSEPWMA
+466,7/17/2025,ABUJA,Mixed/General,4197.1,Landfill,AEPB
+467,9/27/2025, Port Harcourt,Plastic,4404.2,Landfill,RIWAMA
+468,17/07/2025,port harcourt,Mixed/General,4887.7,illegal dumping,RIWAMA
+469,22/10/2025,PORT HARCOURT,Paper,3005.1,Landfill,RIWAMA
+470,8/22/2025,kano,Organic,966.5,Landfill,REMASAB
+471,10/2/2025,Uyo,Mixed/General,794.9,Landfill,AKSEPWMA
+472,10/1/2025, Uyo,Electronic,2139,Landfill,AKSEPWMA
+473,14/11/2025,Uyo,Paper,1316,Landfill,AKSEPWMA
+473,14/11/2025,Uyo,Paper,1316,Landfill,AKSEPWMA
+475,5/23/2025,Abuja,Organic,4826.5,Landfill,AEPB
+476,5/28/2025,Abuja,Paper,1094.6, Landfill,AEPB
+477,19/02/2025,Port  Harcourt,Paper,2031.4, Illegal Dumping,RIWAMA
+478,27/09/2025,LAGOS,Mixed/General,2992.4,Landfill,LAWMA
+479,11/11/2025,Kano,Mixed/General,3866.1,Landfill,REMASAB
+479,11/11/2025,Kano,Mixed/General,3866.1,Landfill,REMASAB
+481,12/22/2025,Kano,Organic,3927.9,Illegal Dumping,REMASAB
+482,3/2/2025,Abuja,Plastic,1431.9,Landfill,AEPB
+483,9/7/2025,Lagos,Paper,2009.8,Recycled,LAWMA
+484,9/9/2025,uyo,Organic,2469.7,Landfill,AKSEPWMA
+485,22/08/2025,Port Harcourt,Metal,4810.7,Landfill,RIWAMA
+486,8/17/2025,KANO,Plastic,1680.4,Landfill,REMASAB
+487,9/23/2025,kano,Plastic,3802,Landfill,REMASAB
+488,9/7/2025,Uyo,Organic,3697.3,Recycled,AKSEPWMA
+489,11/5/2025,Kano,Mixed/General,1113.3,Landfill,REMASAB
+490,10/7/2025,Port Harcourt,Plastic,2468.8,Recycled,RIWAMA
+491,7/8/2025,KANO,Plastic,992.5,Illegal Dumping,REMASAB
+492,27/05/2025,Abuja ,Organic,2744.4,Recycled,AEPB
+493,8/17/2025,abuja,Metal,4248.4,Landfill,AEPB
+494,8/2/2025,lagos,Organic,1050.8,Recycled,LAWMA
+495,3/20/2025,Uyo,Paper,3913.1,Illegal Dumping,AKSEPWMA
+496,10/12/2025,abuja,Metal,99999,Landfill,AEPB
+497,10/26/2025,lagos,Paper,2978.9,Recycled,LAWMA
+498,24/11/2025,Port Harcourt,Paper,3426.1,Landfill,RIWAMA
+499,9/23/2025,KANO,Mixed/General,3539.6,Landfill,REMASAB
+500,11/11/2025,uyo,Metal,1007.2,Landfill,AKSEPWMA
+501,10/3/2025,Lagos,Metal,3613.5,Recycled,LAWMA
+502,6/19/2025, Port Harcourt,Paper,4910.7,Landfill,RIWAMA
+503,21/06/2025,LAGOS,Metal,3959.6,Illegal Dumping,LAWMA
+504,1/4/2025,Uyo,Paper,1442,landfill,AKSEPWMA
+505,7/9/2025,KANO,Mixed/General,3765.2,Recycled,REMASAB
+506,9/30/2025,PORT HARCOURT,Metal,99999,Landfill,RIWAMA
+507,7/27/2025,LAGOS,Organic,1945.1, Recycled,LAWMA
+508,2/5/2025,LAGOS,Plastic,4472.9,Recycled,LAWMA
+509,16/05/2025,Abuja ,Glass,3515.8,Illegal Dumping,AEPB
+510,4/24/2025, Lagos,Glass,1264.9,Landfill,LAWMA
+511,6/24/2025,Uyo,Organic,4633.2,Landfill,AKSEPWMA
+512,8/4/2025, Port Harcourt,Metal,1733.6,Illegal Dumping,RIWAMA
+513,6/7/2025,UYO,Metal,4603.6,Landfill,AKSEPWMA
+514,12/22/2025,Port Harcourt,Plastic,2552.5,Landfill,RIWAMA
+515,22/02/2025,Lagos,Metal,3665.6,Landfill,LAWMA
+516,29/12/2025,lagos,Paper,2837.7,Landfill,LAWMA
+517,9/7/2025,uyo,Paper,459.3,Landfill,AKSEPWMA
+517,9/7/2025,uyo,Paper,459.3,Landfill,AKSEPWMA
+519,6/25/2025,kano,Plastic,3375.7,Landfill,REMASAB
+520,2/12/2025,Abuja,Plastic,4395.4,Recycled,AEPB
+521,1/29/2025,Abuja ,Plastic,2532.7,Recycled,AEPB
+522,11/29/2025,KANO,Glass,4615.9,Illegal Dumping,REMASAB
+523,17/09/2025,lagos,Paper,4041.7,Recycled,LAWMA
+524,4/23/2025, Uyo,Plastic,2298,Landfill,AKSEPWMA
+525,6/1/2025, Lagos,Organic,2219.7,Recycled,LAWMA
+526,10/31/2025,Port  Harcourt,Mixed/General,1041.1,Landfill,RIWAMA
+527,3/28/2025,abuja,Plastic,1986.6,Recycled,AEPB
+528,7/13/2025,Port Harcourt,Glass,4829.2,Landfill,RIWAMA
+529,27/05/2025,UYO,Organic,4313.9,Landfill,AKSEPWMA
+530,10/19/2025,Abuja,Organic,3693.7,Recycled,AEPB
+531,2/9/2025,Port  Harcourt,Organic,3122.4,Landfill,RIWAMA
+532,12/17/2025,Port Harcourt,Plastic,461.4,Landfill,RIWAMA
+533,1/18/2025,Kano,Organic,1620.6,Landfill,REMASAB
+534,12/16/2025, Lagos,Paper,4562.2,Illegal Dumping,LAWMA
+535,11/10/2025, Lagos,Glass,4321.5,Recycled,LAWMA
+536,7/16/2025,abuja,Organic,1305.2,Recycled,AEPB
+537,11/11/2025,kano,Metal,,Landfill,REMASAB
+538,4/19/2025,abuja,Plastic,2522.3,Recycled,AEPB
+539,11/30/2025,PORT HARCOURT,Plastic,445.4,Landfill,RIWAMA
+540,4/21/2025,kano,Metal,1741.2,Landfill,REMASAB
+541,6/13/2025,port harcourt,Mixed/General,1788.4,Recycled,RIWAMA
+542,22/02/2025,uyo,Paper,2499.6,Illegal Dumping,AKSEPWMA
+543,21/05/2025,abuja,Paper,4609.9,Landfill,AEPB
+544,6/5/2025,Abuja ,Mixed/General,348.9,Landfill,AEPB
+545,17/03/2025, Lagos,Organic,2761.4,Landfill,LAWMA
+546,12/12/2025,Lagos,Glass,1154.5,Illegal Dumping,LAWMA
+547,10/20/2025, Uyo,Plastic,189.4,Landfill,AKSEPWMA
+548,3/3/2025,LAGOS,Glass,4231.9,Landfill,LAWMA
+549,17/08/2025,abuja,Organic,99999,Landfill,AEPB
+550,23/04/2025,PORT HARCOURT,Plastic,4696.1,Landfill,RIWAMA
+551,1/10/2025,Lagos,Mixed/General,1442.3,Landfill,LAWMA
+552,7/5/2025,lagos,Organic,173.3,Recycled,LAWMA
+553,2/11/2025, Lagos,Mixed/General,77.9,Landfill,LAWMA
+554,9/27/2025,Uyo,Organic,3468.6,Landfill,AKSEPWMA
+555,9/2/2025,ABUJA,Paper,3383.7,Landfill,AEPB
+556,10/11/2025,UYO,Plastic,2718.8,Landfill,AKSEPWMA
+557,28/01/2025,abuja,Mixed/General,1893.6,Landfill,AEPB
+558,12/17/2025, Uyo,Paper,4854.1,Illegal Dumping,AKSEPWMA
+559,3/4/2025,kano,Organic,3757.8,Landfill,REMASAB
+560,3/25/2025,ABUJA,Paper,4031.6,recycled,AEPB
+561,10/18/2025,Uyo,Paper,1287.2,Landfill,AKSEPWMA
+562,11/18/2025,kano,Organic,1858.9,Landfill,REMASAB
+563,10/8/2025,ABUJA,Organic,4597.7,Landfill,AEPB
+564,4/5/2025,ABUJA,Organic,1576.7,Illegal Dumping,AEPB
+565,12/12/2025, Port Harcourt,Plastic,1180.3,Landfill,RIWAMA
+566,27/06/2025, Uyo,Plastic,168.6,Landfill,AKSEPWMA
+567,7/12/2025,abuja,Plastic,2768.9,recycled,AEPB
+568,21/09/2025, Port Harcourt,Plastic,1584.1,Illegal Dumping,RIWAMA
+569,10/19/2025,uyo,Electronic,2460.2,Landfill,AKSEPWMA
+570,5/28/2025,lagos,Plastic,701.6,Recycled,LAWMA
+571,22/02/2025,ABUJA,Mixed/General,789.3,Landfill,AEPB
+572,2/7/2025,PORT HARCOURT,Organic,3455.9,Landfill,RIWAMA
+573,11/19/2025,LAGOS,Organic,3348.9,Landfill,LAWMA
+574,6/20/2025, Lagos,Plastic,2257.9,Landfill,LAWMA
+575,3/14/2025,uyo,Organic,3768.9,Landfill,AKSEPWMA
+576,8/11/2025,kano,Organic,3116.3,Landfill,REMASAB
+577,22/12/2025,ABUJA,Plastic,3595.1,Recycled,AEPB
+578,8/20/2025,LAGOS,Paper,2866.1,Illegal Dumping,LAWMA
+579,3/3/2025, Uyo,Organic,3764.9,Landfill,AKSEPWMA
+580,3/5/2025,PORT HARCOURT,Organic,2747.1, Landfill,RIWAMA
+581,18/02/2025, Port Harcourt,Organic,3544.6,Illegal Dumping,RIWAMA
+582,2/4/2025,KANO,Mixed/General,2367.9,Illegal Dumping,REMASAB
+583,1/26/2025,PORT HARCOURT,Organic,176.5,Recycled,RIWAMA
+584,2/26/2025,PORT HARCOURT,Organic,136.5,Landfill,RIWAMA
+585,12/7/2025,PORT HARCOURT,Mixed/General,2768.4,Landfill,RIWAMA
+586,2/28/2025,LAGOS,Plastic,1927.4,Landfill,LAWMA
+587,2/15/2025, Lagos,Mixed/General,2651.4,Landfill,LAWMA
+588,7/28/2025,ABUJA,Mixed/General,2434.7,Recycled,AEPB
+589,25/08/2025,Lagos,Plastic,3574.2, Landfill,LAWMA
+590,2/7/2025,uyo,Paper,2545.8,Landfill,AKSEPWMA
+591,8/4/2025,PORT HARCOURT,Organic,3324.1,Illegal Dumping,RIWAMA
+592,5/26/2025,Port Harcourt,Organic,4417.2,Landfill,RIWAMA
+593,11/6/2025,abuja,Organic,4877.5,Recycled,AEPB
+594,3/29/2025, Port Harcourt,Mixed/General,99999,Landfill,RIWAMA
+595,3/20/2025,Lagos,Organic,1106.2,Recycled,LAWMA
+596,6/11/2025, Port Harcourt,Mixed/General,1269.9,Landfill,RIWAMA
+597,7/2/2025, Port Harcourt,Plastic,,Landfill,RIWAMA
+598,8/11/2025,Abuja,Paper,2277.2,Landfill,AEPB
+599,7/6/2025,ABUJA,Paper,4056.4,Landfill,AEPB
+600,9/11/2025,Abuja ,Glass,2612.3,Illegal Dumping,AEPB
+601,1/20/2025,Abuja ,Plastic,,Landfill,AEPB
+602,9/16/2025,Abuja ,Plastic,3283.1,Landfill,AEPB
+603,1/20/2025,KANO,Organic,4470.8,Landfill,REMASAB
+604,8/26/2025,UYO,Organic,3153.5,Landfill,AKSEPWMA
+605,10/22/2025, Lagos,Paper,4540.5,Recycled,LAWMA
+606,8/3/2025,ABUJA,Mixed/General,1776.2,Landfill,AEPB
+607,23/12/2025,KANO,Organic,1318.8,Illegal Dumping,REMASAB
+608,2/22/2025,Abuja ,Plastic,2276.3,Recycled,AEPB
+609,7/1/2025,Port Harcourt,Glass,693.5,Illegal Dumping,RIWAMA
+610,6/3/2025,lagos,Plastic,1838.9,Landfill,LAWMA
+611,11/18/2025,kano,Organic,1446.9, Recycled,REMASAB
+612,20/10/2025,Uyo,Organic,855.9,Landfill,AKSEPWMA
+613,1/1/2025,uyo,Plastic,1555.7,Recycled,AKSEPWMA
+614,3/11/2025,KANO,Plastic,2641.8,Illegal Dumping,REMASAB
+615,4/9/2025, Lagos,Metal,2233.1,Landfill,LAWMA
+616,30/06/2025,LAGOS,Plastic,1450.7,Recycled,LAWMA
+617,2/6/2025,Uyo,Metal,3086.8,Landfill,AKSEPWMA
+618,5/7/2025,abuja,Electronic,3447.6,Landfill,AEPB
+619,9/11/2025,port harcourt,Electronic,3700.3,Landfill,RIWAMA
+620,7/2/2025,lagos,Plastic,4026.6,Landfill,LAWMA
+621,10/16/2025,lagos,Plastic,99999,Landfill,LAWMA
+622,3/24/2025,LAGOS,Organic,3790.4,Recycled,LAWMA
+623,20/10/2025,port harcourt,Plastic,298.1,Recycled,RIWAMA
+624,12/7/2025,abuja,Paper,734.3,Landfill,AEPB
+625,4/1/2025,KANO,Mixed/General,356.6,Landfill,REMASAB
+626,7/8/2025, Lagos,Paper,1716.7,Illegal Dumping,LAWMA
+626,7/8/2025, Lagos,Paper,1716.7,Illegal Dumping,LAWMA
+628,28/05/2025, Lagos,Paper,3298,Landfill,LAWMA
+629,20/07/2025, Lagos,Paper,1249,Illegal Dumping,LAWMA
+630,6/6/2025, Port Harcourt,Plastic,3235.1,Landfill,RIWAMA
+631,12/21/2025,Port  Harcourt,Organic,135.3,Landfill,RIWAMA
+632,1/15/2025,port harcourt,Plastic,2181.5,Recycled,RIWAMA
+633,5/15/2025,KANO,Organic,4686.8,Landfill,REMASAB
+634,4/23/2025,Port  Harcourt,Plastic,1836,Illegal Dumping,RIWAMA
+635,2/7/2025, Lagos,Mixed/General,3686.4,Illegal Dumping,LAWMA
+636,8/17/2025, Uyo,Glass,2927.7,Landfill,AKSEPWMA
+637,7/15/2025,abuja,Plastic,3612.2,Recycled,AEPB
+638,4/1/2025,kano,Plastic,4422.7,Recycled,REMASAB
+639,5/27/2025,KANO,Plastic,4479.2,Landfill,REMASAB
+640,10/28/2025,Lagos,Organic,3796.3,Landfill,LAWMA
+641,2/16/2025,ABUJA,Paper,379.2,Landfill,AEPB
+642,1/12/2025,Port  Harcourt,Plastic,704.3,Illegal Dumping,RIWAMA
+643,8/5/2025,Abuja ,Electronic,3936.5,Landfill,AEPB
+644,12/20/2025,ABUJA,Glass,99999,Recycled,AEPB
+645,10/18/2025,uyo,Organic,1873.5,Recycled,AKSEPWMA
+646,3/5/2025,Uyo,Paper,4129.8,Landfill,AKSEPWMA
+647,8/18/2025, Lagos,Metal,1062,Recycled,LAWMA
+648,10/15/2025,PORT HARCOURT,Plastic,4782.9,recycled,RIWAMA
+649,28/05/2025,Lagos,Organic,4334.2,Landfill,LAWMA
+650,1/1/2025,Uyo,Organic,1615,Landfill,AKSEPWMA
+651,4/19/2025,kano,Organic,574.5,Landfill,REMASAB
+652,2/8/2025,Abuja,Plastic,3626.6,Recycled,AEPB
+653,3/21/2025, Uyo,Organic,4928.2,Illegal Dumping,AKSEPWMA
+654,5/8/2025,Port  Harcourt,Mixed/General,3938.1,Landfill,RIWAMA
+655,12/26/2025,PORT HARCOURT,Metal,1219.9,Landfill,RIWAMA
+656,3/2/2025,uyo,Organic,1430.9,Landfill,AKSEPWMA
+657,8/19/2025,lagos,Plastic,955.1,Landfill,LAWMA
+658,20/04/2025,lagos,Mixed/General,2515,Recycled,LAWMA
+659,8/22/2025,Abuja ,Mixed/General,1457.4,Landfill,AEPB
+660,25/05/2025,abuja,Glass,2579.4,Landfill,AEPB
+661,14/01/2025,port harcourt,Organic,1551.2,Recycled,RIWAMA
+662,3/2/2025,Port Harcourt,Organic,4131.2,Recycled,RIWAMA
+663,10/27/2025,KANO,Mixed/General,230.2,Landfill,REMASAB
+664,10/15/2025,lagos,Paper,4923,Landfill,LAWMA
+665,11/9/2025,kano,Glass,715.9,Illegal Dumping,REMASAB
+666,12/12/2025,uyo,Organic,4212,Illegal Dumping,AKSEPWMA
+667,27/08/2025,PORT HARCOURT,Metal,4967.2,Illegal Dumping,RIWAMA
+668,10/21/2025,abuja,Organic,1263,Recycled,AEPB
+669,12/30/2025,UYO,Organic,3727.8,Landfill,AKSEPWMA
+670,18/01/2025,Lagos,Metal,3245.3,Landfill,LAWMA
+671,6/30/2025,lagos,Organic,,Recycled,LAWMA
+672,11/21/2025, Uyo,Mixed/General,2263,Landfill,AKSEPWMA
+673,30/01/2025,KANO,Organic,3905.4,illegal dumping,REMASAB
+674,12/29/2025,Lagos,Organic,742.1, Recycled,LAWMA
+675,9/21/2025,abuja,Plastic,2466.3,Landfill,AEPB
+676,2/15/2025,KANO,Mixed/General,618.4,Illegal Dumping,REMASAB
+677,19/09/2025,ABUJA,Mixed/General,3705.5,Landfill,AEPB
+678,11/27/2025,Lagos,Organic,4131.1,Recycled,LAWMA
+679,1/7/2025,LAGOS,Plastic,306.9,Recycled,LAWMA
+680,12/15/2025,KANO,Paper,182.8,Landfill,REMASAB
+681,8/31/2025,PORT HARCOURT,Plastic,4101.8,Illegal Dumping,RIWAMA
+682,3/19/2025,KANO,Mixed/General,2259.7,Illegal Dumping,REMASAB
+683,8/5/2025,lagos,Plastic,4642.9,Recycled,LAWMA
+684,9/6/2025,KANO,Paper,76.7,Landfill,REMASAB
+685,8/14/2025,KANO,Organic,2558.1,Illegal Dumping,REMASAB
+686,6/6/2025,Abuja,Glass,2065.1,illegal dumping,AEPB
+687,29/08/2025,Kano,Paper,1086,Illegal Dumping,REMASAB
+688,11/7/2025,kano,Plastic,2239.6,Illegal Dumping,REMASAB
+689,4/23/2025, Lagos,Organic,4138.2,Landfill,LAWMA
+690,26/09/2025,Uyo,Organic,99999,Landfill,AKSEPWMA
+690,26/09/2025,Uyo,Organic,99999,Landfill,AKSEPWMA
+692,6/2/2025,Lagos,Mixed/General,1919.2,Illegal Dumping,LAWMA
+693,4/1/2025,kano,Paper,1846.5,Landfill,REMASAB
+694,5/4/2025,Port  Harcourt,Paper,2170.9,Recycled,RIWAMA
+695,1/31/2025, Uyo,Plastic,54.1,Landfill,AKSEPWMA
+696,5/1/2025,LAGOS,Plastic,190.9,Recycled,LAWMA
+697,6/7/2025,Lagos,Organic,,Landfill,LAWMA
+698,3/7/2025,ABUJA,Mixed/General,843.1,Landfill,AEPB
+699,22/04/2025,port harcourt,Plastic,,Recycled,RIWAMA
+700,19/11/2025,KANO,Organic,3399.6,Illegal Dumping,REMASAB
+701,2/11/2025,kano,Mixed/General,3603.7,Landfill,REMASAB
+702,3/30/2025,Abuja ,Plastic,615.7,Recycled,AEPB
+703,9/27/2025,LAGOS,Organic,1175.2,illegal dumping,LAWMA
+704,2/9/2025,KANO,Electronic,4779.1,Landfill,REMASAB
+705,7/13/2025,abuja,Organic,2664.3,Landfill,AEPB
+706,1/5/2025,Uyo,Plastic,2324,Landfill,AKSEPWMA
+707,3/8/2025,Port Harcourt,Organic,3885.8,Landfill,RIWAMA
+708,20/10/2025,kano,Metal,3513.7,Illegal Dumping,REMASAB
+709,12/20/2025,port harcourt,Metal,1448.8,Illegal Dumping,RIWAMA
+710,3/1/2025, Port Harcourt,Organic,3799.8,Landfill,RIWAMA
+711,2/9/2025, Lagos,Plastic,4429,Recycled,LAWMA
+712,2/14/2025,Lagos,Paper,1014.7,Landfill,LAWMA
+713,8/22/2025,abuja,Plastic,51.6,Landfill,AEPB
+714,9/1/2025,uyo,Mixed/General,4274.1,Recycled,AKSEPWMA
+715,2/2/2025,PORT HARCOURT,Paper,4664.4,Illegal Dumping,RIWAMA
+716,6/19/2025,KANO,Organic,2175.6,Landfill,REMASAB
+717,8/18/2025,LAGOS,Mixed/General,95.5,Recycled,LAWMA
+718,5/18/2025,abuja,Electronic,4399.6,Recycled,AEPB
+719,2/2/2025,Port Harcourt,Mixed/General,3667.2,Landfill,RIWAMA
+719,2/2/2025,Port Harcourt,Mixed/General,3667.2,Landfill,RIWAMA
+721,28/07/2025,PORT HARCOURT,Plastic,3877.7,Illegal Dumping,RIWAMA
+722,25/09/2025,lagos,Organic,4040.8,Landfill,LAWMA
+723,1/27/2025,Lagos,Electronic,654.8,Landfill,LAWMA
+724,7/21/2025,Kano,Metal,1244.6,Landfill,REMASAB
+725,1/10/2025,Lagos,Mixed/General,3672,Recycled,LAWMA
+726,11/17/2025,lagos,Organic,1616.3,recycled,LAWMA
+727,2/21/2025,ABUJA,Metal,4797.1,Landfill,AEPB
+727,2/21/2025,ABUJA,Metal,4797.1,Landfill,AEPB
+729,7/5/2025, Port Harcourt,Plastic,3888.1,Illegal Dumping,RIWAMA
+730,26/10/2025, Lagos,Plastic,3498.7,Recycled,LAWMA
+731,29/05/2025,LAGOS,Organic,3688.3,recycled,LAWMA
+732,3/7/2025,kano,Metal,114.5,Illegal Dumping,REMASAB
+733,12/5/2025,kano,Paper,1225.6,Illegal Dumping,REMASAB
+734,12/9/2025,Port Harcourt,Metal,4955.5,Landfill,RIWAMA
+735,17/05/2025,KANO,Glass,4055.6,Recycled,REMASAB
+736,4/19/2025,Port Harcourt,Metal,852.5,Recycled,RIWAMA
+737,5/3/2025,PORT HARCOURT,Electronic,3311.3,Landfill,RIWAMA
+738,6/8/2025,ABUJA,Organic,2991.3,Recycled,AEPB
+739,9/20/2025,kano,Organic,3889.1,Landfill,REMASAB
+740,5/26/2025,UYO,Plastic,2932.1,Landfill,AKSEPWMA
+741,10/5/2025,uyo,Plastic,2934.8,Landfill,AKSEPWMA
+742,11/11/2025,KANO,Paper,4378,Recycled,REMASAB
+743,9/25/2025,uyo,Organic,790.4,Landfill,AKSEPWMA
+744,4/12/2025,kano,Plastic,3951,Landfill,REMASAB
+745,16/07/2025, Uyo,Paper,1789.2,Landfill,AKSEPWMA
+746,12/30/2025,lagos,Organic,1029.3,Recycled,LAWMA
+747,8/1/2025,lagos,Paper,3764.7,Landfill,LAWMA
+748,12/18/2025,Abuja ,Glass,1203.4,Illegal Dumping,AEPB
+749,9/4/2025,LAGOS,Paper,953.3,Recycled,LAWMA
+750,1/9/2025, Port Harcourt,Plastic,486,Recycled,RIWAMA
+751,4/12/2025,abuja,Paper,886.1,Landfill,AEPB
+752,4/28/2025,UYO,Mixed/General,2237.7,Landfill,AKSEPWMA
+753,14/12/2025,ABUJA,Organic,895.7,Landfill,AEPB
+754,28/01/2025,lagos,Metal,,Landfill,LAWMA
+755,5/26/2025,Abuja ,Mixed/General,123,Landfill,AEPB
+756,2/10/2025,KANO,Organic,809.3, Landfill,REMASAB
+757,5/16/2025,Kano,Glass,3084.4,Landfill,REMASAB
+758,18/12/2025, Uyo,Mixed/General,3066.9,Landfill,AKSEPWMA
+759,8/3/2025,Port  Harcourt,Electronic,1685.9,Landfill,RIWAMA
+760,2/9/2025,abuja,Organic,4109.3,Illegal Dumping,AEPB
+761,12/26/2025,uyo,Mixed/General,995.1,Illegal Dumping,AKSEPWMA
+762,27/06/2025,abuja,Mixed/General,,Recycled,AEPB
+763,4/29/2025,uyo,Plastic,4324.8,Recycled,AKSEPWMA
+764,11/8/2025, Lagos,Paper,2150.8,Illegal Dumping,LAWMA
+765,5/2/2025,ABUJA,Mixed/General,99999,Illegal Dumping,AEPB
+766,3/2/2025,KANO,Organic,3999.3,Landfill,REMASAB
+767,7/10/2025,abuja,Plastic,673.3,Landfill,AEPB
+768,4/20/2025,UYO,Paper,1614.8,Illegal Dumping,AKSEPWMA
+769,2/21/2025,kano,Metal,2168.4,Landfill,REMASAB
+770,12/7/2025, Lagos,Organic,2275.9,Recycled,LAWMA
+771,3/13/2025,UYO,Organic,2501.9,Landfill,AKSEPWMA
+772,22/08/2025,UYO,Metal,4713.7,Illegal Dumping,AKSEPWMA
+773,7/8/2025,uyo,Plastic,4138.4,Landfill,AKSEPWMA
+774,3/19/2025, Uyo,Paper,587.6,Landfill,AKSEPWMA
+775,4/9/2025,Uyo,Paper,2328.9,Landfill,AKSEPWMA
+776,12/25/2025,lagos,Plastic,1657.3,Landfill,LAWMA
+777,28/06/2025,UYO,Plastic,643.3,Landfill,AKSEPWMA
+778,10/4/2025, Lagos,Organic,259.5,Recycled,LAWMA
+779,8/30/2025,Abuja,Organic,639.3,Illegal Dumping,AEPB
+780,9/16/2025, Lagos,Plastic,1328.5,Landfill,LAWMA
+781,9/8/2025,lagos,Paper,848.1,Landfill,LAWMA
+782,8/31/2025,LAGOS,Mixed/General,2818.8,Recycled,LAWMA
+783,3/12/2025,LAGOS,Paper,2834.1,Landfill,LAWMA
+784,1/4/2025,lagos,Metal,4145.9,Illegal Dumping,LAWMA
+785,9/6/2025,PORT HARCOURT,Metal,3292.6,Landfill,RIWAMA
+786,10/10/2025,uyo,Organic,2554.9,landfill,AKSEPWMA
+787,1/8/2025,LAGOS,Mixed/General,2154.5,Illegal Dumping,LAWMA
+788,1/5/2025,PORT HARCOURT,Paper,3373.6,Recycled,RIWAMA
+789,6/23/2025,Lagos,Paper,641,Recycled,LAWMA
+790,14/11/2025,abuja,Metal,2081.2,Landfill,AEPB
+791,1/8/2025, Uyo,Organic,698.8,Landfill,AKSEPWMA
+792,7/12/2025,lagos,Mixed/General,87.9,Recycled,LAWMA
+793,12/27/2025,abuja,Glass,4206.4,Recycled,AEPB
+794,12/31/2025,Abuja,Plastic,2720,recycled,AEPB
+795,1/3/2025,port harcourt,Mixed/General,4952.3,Recycled,RIWAMA
+796,8/25/2025,uyo,Mixed/General,4432,Landfill,AKSEPWMA
+797,7/13/2025,LAGOS,Glass,1598.2,Illegal Dumping,LAWMA
+798,6/13/2025,UYO,Glass,1703.7,Illegal Dumping,AKSEPWMA
+799,1/17/2025,Abuja,Organic,446.8,Recycled,AEPB
+800,5/7/2025,Lagos,Organic,4456.6,Recycled,LAWMA
+801,22/10/2025,abuja,Metal,1820.1,Landfill,AEPB
+802,6/4/2025,Port  Harcourt,Organic,3592.7,Landfill,RIWAMA
+803,11/3/2025,Uyo,Organic,4550.9,Landfill,AKSEPWMA
+804,11/12/2025,Port Harcourt,Electronic,928.7,Illegal Dumping,RIWAMA
+805,12/25/2025,abuja,Plastic,163.8,Landfill,AEPB
+806,12/1/2025,Kano,Paper,4188,Recycled,REMASAB
+807,7/28/2025,Lagos,Electronic,175,Landfill,LAWMA
+808,7/8/2025,Kano,Organic,2359.3,recycled,REMASAB
+809,7/7/2025,lagos,Paper,2813.8,Landfill,LAWMA
+810,16/01/2025,kano,Paper,1428,Landfill,REMASAB
+811,1/23/2025,Port  Harcourt,Plastic,2122.9,Landfill,RIWAMA
+812,1/4/2025,kano,Electronic,2907.2,Landfill,REMASAB
+813,7/11/2025,UYO,Plastic,1561.8,Illegal Dumping,AKSEPWMA
+813,7/11/2025,UYO,Plastic,1561.8,Illegal Dumping,AKSEPWMA
+815,6/10/2025,Lagos,Metal,2644,Landfill,LAWMA
+816,5/16/2025,ABUJA,Paper,998.8,Illegal Dumping,AEPB
+817,2/13/2025,port harcourt,Plastic,925.3,Landfill,RIWAMA
+818,11/6/2025,LAGOS,Glass,2102.6,Landfill,LAWMA
+819,12/13/2025,Kano,Plastic,2707.8,Landfill,REMASAB
+820,12/12/2025,abuja,Paper,3952.4,Landfill,AEPB
+821,3/6/2025,PORT HARCOURT,Organic,3424.1,Landfill,RIWAMA
+822,2/15/2025,kano,Plastic,369,Landfill,REMASAB
+823,20/10/2025,Kano,Paper,2470.6,Recycled,REMASAB
+824,1/5/2025,KANO,Metal,2127.1,Illegal Dumping,REMASAB
+825,1/30/2025,kano,Glass,,Illegal Dumping,REMASAB
+826,5/5/2025,Lagos,Organic,3949.4,Recycled,LAWMA
+827,10/29/2025,UYO,Plastic,4706.9,Landfill,AKSEPWMA
+828,4/20/2025,KANO,Organic,4867,Landfill,REMASAB
+829,9/27/2025,Uyo,Organic,4297,Landfill,AKSEPWMA
+830,3/5/2025,abuja,Metal,4497.8,Landfill,AEPB
+831,9/12/2025,UYO,Plastic,1191.3,Landfill,AKSEPWMA
+832,3/2/2025,abuja,Glass,1200.6,Recycled,AEPB
+833,2/16/2025,lagos,Organic,1477.9,Landfill,LAWMA
+834,2/11/2025, Port Harcourt,Glass,4539.3,Landfill,RIWAMA
+835,5/3/2025,UYO,Plastic,4982.9,Illegal Dumping,AKSEPWMA
+836,28/11/2025,lagos,Paper,1532.6,Recycled,LAWMA
+837,4/19/2025,PORT HARCOURT,Organic,4302,Illegal Dumping,RIWAMA
+837,4/19/2025,PORT HARCOURT,Organic,4302,Illegal Dumping,RIWAMA
+839,11/1/2025, Lagos,Organic,4716.4,Recycled,LAWMA
+840,11/17/2025,Abuja,Plastic,2126.3,Recycled,AEPB
+841,26/04/2025,PORT HARCOURT,Organic,3028.6,Illegal Dumping,RIWAMA
+842,30/10/2025, Uyo,Organic,197.3,Landfill,AKSEPWMA
+843,8/9/2025,kano,Plastic,1918.4,Recycled,REMASAB
+844,16/03/2025,Lagos,Organic,668.6,Recycled,LAWMA
+845,12/15/2025,Abuja ,Paper,1527.3,Landfill,AEPB
+846,2/19/2025,Port  Harcourt,Organic,2931.6,recycled,RIWAMA
+847,10/7/2025, Lagos,Organic,1335.7,Recycled,LAWMA
+848,6/25/2025,LAGOS,Plastic,3621.5,Landfill,LAWMA
+849,12/24/2025,Lagos,Plastic,2953.3,Landfill,LAWMA
+850,6/21/2025,abuja,Plastic,1167.3,Landfill,AEPB
+851,12/10/2025,Uyo,Plastic,4393.9,Illegal Dumping,AKSEPWMA
+852,14/08/2025, Lagos,Electronic,2360.8,Landfill,LAWMA
+853,10/30/2025,UYO,Plastic,2015.4,Landfill,AKSEPWMA
+854,21/01/2025,Port Harcourt,Plastic,2393.6,Landfill,RIWAMA
+855,10/15/2025,KANO,Organic,434.5,Recycled,REMASAB
+856,5/31/2025,KANO,Plastic,3232.9,Landfill,REMASAB
+857,15/03/2025,Uyo,Paper,2254.6,Landfill,AKSEPWMA
+858,27/11/2025,Abuja,Plastic,3089.2,Landfill,AEPB
+859,8/25/2025,Abuja,Organic,1950.4,Landfill,AEPB
+860,31/05/2025,KANO,Paper,344.4,landfill,REMASAB
+861,22/05/2025,abuja,Organic,2727.5,Recycled,AEPB
+862,2/26/2025,Abuja ,Mixed/General,459,Landfill,AEPB
+863,8/29/2025,Abuja ,Glass,2717.6,Landfill,AEPB
+864,5/13/2025,Lagos,Electronic,3748.9,Recycled,LAWMA
+865,26/07/2025, Lagos,Mixed/General,1010.7,Landfill,LAWMA
+866,3/12/2025,ABUJA,Plastic,2635.2,Recycled,AEPB
+867,6/19/2025,Uyo,Organic,1577.4,Illegal Dumping,AKSEPWMA

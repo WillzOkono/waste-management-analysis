@@ -1,0 +1,20 @@
+-- Waste Management Project - Question 3 (MySQL)
+-- Do illegal dumping, landfill and recycling change from month to month?
+--
+-- TEMPLATE: replace the words in CAPITALS with your real names before running:
+--   TABLE_NAME       = your table
+--   DATE_COLUMN      = the date column
+--   DISPOSAL_COLUMN  = the column holding Recycled / Landfill / Illegal Dumping
+--   WEIGHT_COLUMN    = the weight collected column
+-- Also check that the text values ('Recycled', 'Landfill', 'Illegal Dumping')
+-- match how they are spelled in your data.
+
+SELECT
+    MONTH(DATE_COLUMN) AS month_number,
+    ROUND(100 * SUM(CASE WHEN DISPOSAL_COLUMN = 'Recycled' THEN WEIGHT_COLUMN ELSE 0 END) / SUM(WEIGHT_COLUMN), 1) AS recycled_pct,
+    ROUND(100 * SUM(CASE WHEN DISPOSAL_COLUMN = 'Landfill' THEN WEIGHT_COLUMN ELSE 0 END) / SUM(WEIGHT_COLUMN), 1) AS landfill_pct,
+    ROUND(100 * SUM(CASE WHEN DISPOSAL_COLUMN = 'Illegal Dumping' THEN WEIGHT_COLUMN ELSE 0 END) / SUM(WEIGHT_COLUMN), 1) AS illegal_dumping_pct
+FROM TABLE_NAME
+WHERE WEIGHT_COLUMN <> 99999   -- excludes the data entry error (row kept in the table, not deleted)
+GROUP BY MONTH(DATE_COLUMN)
+ORDER BY month_number;
